@@ -1,4 +1,4 @@
-Here's a compiled and organized version of the key notes from the LinkedIn Learning course "Critical Thinking for Effective Communication":
+Here are the keynotes from the LinkedIn Learning course "Critical Thinking for Effective Communication":
 
 ---
 
