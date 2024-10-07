@@ -4,13 +4,13 @@
 
 # Product School
 
-* https://productschool.teachable.com/p/pdc (Free)
-* https://productschool.teachable.com/p/aic (Free)
-* https://productschool.teachable.com/p/productlaunches (Free)
-* https://productschool.teachable.com/p/productstrategy (Free)
-* https://productschool.teachable.com/p/productroadmapping (Free)
-* https://productschool.teachable.com/p/productledgrowth (Free)
-* https://productschool.teachable.com/p/productanalytics (Free)
+* Product Discovery Micro-Certification (PDC)™️: https://productschool.teachable.com/p/pdc (Free)
+* Artificial Intelligence Micro-Certification (AIC)™️: https://productschool.teachable.com/p/aic (Free)
+* Product Launches Micro-Certification (PRLC)™️: https://productschool.teachable.com/p/productlaunches (Free)
+* Product Strategy Micro-Certification (PSC)™️: https://productschool.teachable.com/p/productstrategy (Free)
+* Product Roadmapping Micro-Certification (PRC)™️: https://productschool.teachable.com/p/productroadmapping (Free)
+* Product-Led Growth Micro-Certification (PLGC)™️: https://productschool.teachable.com/p/productledgrowth (Free)
+* Product Analytics Micro-Certification (PAC)™: https://productschool.teachable.com/p/productanalytics (Free)
 
 # Pendo.io x mind the product:
 
