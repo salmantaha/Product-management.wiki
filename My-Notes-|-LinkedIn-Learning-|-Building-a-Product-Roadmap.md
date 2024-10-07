@@ -1,4 +1,4 @@
-Here's a compiled and organized version of the key notes from the LinkedIn Learning course "Building a Product Roadmap":
+Here's a compiled and organized version of the keynotes from the LinkedIn Learning course "Building a Product Roadmap":
 
 ---
 
