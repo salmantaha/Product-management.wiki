@@ -14,8 +14,8 @@
 
 # Pendo.io x mind the product:
 
-* Product Management Basics Certification Course: https://www.productledcertified.com/product-management-basics (Free for a limited time, 49 otherwise)
-* Radical Product Thinking: Vision Setting Course: https://www.productledcertified.com/radical-product-thinking-vision-setting (Free for a limited time, 49 otherwise)
-* Digital Adoption Certification Course: https://www.productledcertified.com/digital-adoption-certification-course (Free for a limited time, 49 otherwise)
-* AI for Product Management Course: https://www.productledcertified.com/ai-for-product-management (Free for a limited time, 49 otherwise)
+* Product Management Basics Certification Course: https://www.productledcertified.com/product-management-basics (Free for a limited time, $149 otherwise)
+* Radical Product Thinking: Vision Setting Course: https://www.productledcertified.com/radical-product-thinking-vision-setting (Free for a limited time, $149 otherwise)
+* Digital Adoption Certification Course: https://www.productledcertified.com/digital-adoption-certification-course (Free for a limited time, $149 otherwise)
+* AI for Product Management Course: https://www.productledcertified.com/ai-for-product-management (Free for a limited time, $149 otherwise)
 
