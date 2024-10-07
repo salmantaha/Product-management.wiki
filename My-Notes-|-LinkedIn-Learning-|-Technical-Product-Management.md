@@ -1,4 +1,4 @@
-Here's a compiled and organized version of the keynotes from the LinkedIn Learning course "Technical Product Management":
+Here are the keynotes from the LinkedIn Learning course "Technical Product Management":
 
 ---
 
